@@ -1,0 +1,13 @@
+functions:
+  forge-message: true
+  open-on-anvil-click: true
+
+enchantments:
+  LOOT_BONUS:
+    max-level: 6
+
+messages:
+  forged:
+    [
+      "&7Forjado por: %prefix% %player%"
+    ]
